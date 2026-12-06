@@ -8,6 +8,7 @@
 # File variabel lokal (berisi secret/credentials)
 *.tfvars
 *.tfvars.json
+!*.tfvars.example
 
 # Log & override lokal
 crash.log
